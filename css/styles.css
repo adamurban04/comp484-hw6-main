@@ -1,4 +1,4 @@
-/* Color Palette
+/* Color Palette from Adobe Color Wheel
 --teal:          #76D6DB  - header & footer backgrounds
 --sky:           #A1D6F5  - body & section backgrounds
 --ice-blue:      #C4E1F2  - borders
@@ -16,8 +16,7 @@
     --periwinkle:    #8484F5;
 }
 
-/* Global styles 
-------------------------------------*/
+/* Global styles */
 body {
     background: var(--sky);
     font-family: 'Public Sans', sans-serif;
@@ -56,8 +55,7 @@ header img {
 }
 
 
-/* Header & Footer 
-------------------------------------*/
+/* Header & Footer */
 header {
     background: var(--teal);
     color: #1a1a1a;
@@ -75,8 +73,7 @@ footer a {
 }
 
 
-/* Work Experience
-------------------------------------*/
+/* Work Experience */
 .work-experience {
     background: var(--sky);
     color: #1a1a1a;
@@ -84,8 +81,7 @@ footer a {
 }
 
 
-/* Education
-------------------------------------*/
+/* Education */
 .education {
     background: var(--sky);
     color: #1a1a1a;

@@ -1,0 +1,93 @@
+/* Color Palette
+--teal:          #76D6DB  - header & footer backgrounds
+--sky:           #A1D6F5  - body & section backgrounds
+--ice-blue:      #C4E1F2  - borders
+--lavender-blue: #C4D3F2  - section dividers
+--mint:          #D8F2EB  - special backgrounds
+--periwinkle:    #8484F5  - link hover
+*/
+
+:root {
+    --teal:          #8dd7ee;
+    --sky:           #e4f2fa;
+    --ice-blue:      #C4E1F2;
+    --lavender-blue: #C4D3F2;
+    --mint:          #D8F2EB;
+    --periwinkle:    #8484F5;
+}
+
+/* Global styles 
+------------------------------------*/
+body {
+    background: var(--sky);
+    font-family: 'Public Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #1a1a1a;
+}
+
+h1 {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+h3 {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+h4, h5, h6 {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-weight: 500;
+}
+
+header img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* Header & Footer 
+------------------------------------*/
+header {
+    background: var(--teal);
+    color: #1a1a1a;
+    padding: 2rem;
+}
+
+footer {
+    background: var(--teal);
+    color: #1a1a1a;
+    padding: 2rem;
+}
+
+footer a {
+    color: #1a1a1a;
+}
+
+
+/* Work Experience
+------------------------------------*/
+.work-experience {
+    background: var(--sky);
+    color: #1a1a1a;
+    padding: 2rem;
+}
+
+
+/* Education
+------------------------------------*/
+.education {
+    background: var(--sky);
+    color: #1a1a1a;
+    padding: 2rem;
+}
